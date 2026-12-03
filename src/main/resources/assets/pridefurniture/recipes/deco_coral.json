@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:dye",
+   "data": 15
+  },
+  {
+   "item": "minecraft:dye",
+   "data": 9
+  },
+  {
+   "item": "minecraft:dye",
+   "data": 14
+  }
+ ],
+ "result": {
+  "item": "pridefurniture:deco_coral",
+  "count": 2
+ }
+}

@@ -1,9 +1,43 @@
-# Pride Furniture
+# Pride Furniture for 1.12.2 — PREVIEW
 
 A big furniture mod for **Minecraft 1.12.2** (Forge / Cleanroom) — and the furniture actually **works**.
-Every piece is modelled in **Blockbench**, all original art. Made for the Pride modpack, free for everyone.
+Every piece is modelled in **Blockbench**, all original art. **450+ pieces** and growing. Free for everyone.
 
-## What's in it (100+ pieces and growing)
+> **PREVIEW / beta.** Version 1.2.0 adds ~350 new pieces that have been play-tested, but expect bugs.
+> Please **[report them here](../../issues/new?template=bug_report.md)**.
+
+![Pride Furniture gallery](docs/images/all_furniture.png)
+
+## New in 1.2.0 — Decocraft-style deco that *works* (95 blocks + 6 foods)
+- **Blinds, roller blinds and curtains** — raise / lower, tilt the slats; stacked and side-by-side sets move
+  together and roll row by row; redstone = raised. They really block light (closed 0, tilted ~6, raised full).
+- **Spinning fans** (ceiling, desk, box) that blow items and mobs around.
+- **Dimmable lights** — sneak-click for 100 / 75 / 50 / 25 %, or let the redstone strength set the brightness.
+- **Radios, boombox and jukebox** that play music discs; **CRT TV, arcade cabinet and laptop** with GIF screens.
+- **Kitchen machines** — deep fryer, popcorn machine, juicer, ice maker, waffle iron, slow cooker, stand mixer,
+  chest freezer, water cooler (6 new foods).
+- **Plushies** (hug one for Regeneration), **vending / gumball / claw machines**, **mailbox** (the flag goes up when
+  mail arrives; it also writes a small JSON outbox file in the world folder for server web hooks).
+- **Gym** — trampoline, treadmill, exercise bike, punching bag (each gives a buff).
+- **Growing pots** — tomato, strawberry and flower pots you can harvest.
+- **Holidays** — Christmas tree, wreath, stocking, snowman, **gift boxes that keep their contents**.
+- **Medical / school / store** — IV stand, first-aid kit, **chalkboard** (writes a Book & Quill page), digital clock,
+  lockers, cash register, shopping cart and more.
+
+## Also new: batch 2 (254 pieces)
+Shelves, living room, bedroom and office: beds (single to canopy, bunk and loft beds), sofas, sectionals, recliners,
+dining sets, dressers, wardrobes, desks, filing cabinets, pianos (grand, upright), grandfather clock, library
+shelves, chandeliers and pendant lights, patio furniture, record player, safe, trophy case, armor mannequin,
+sword rack and lots more — in several woods and colours.
+
+## Screenshots
+| | |
+|---|---|
+| ![Showroom](docs/images/room_overview.png) | ![Blinds closed / tilted / raised](docs/images/blinds_sheet.png) |
+| ![GIF screens and kitchen machines](docs/images/screens.png) | ![Gym and holidays](docs/images/gym_holidays.png) |
+| ![Yard](docs/images/yard.png) | ![Grand piano](docs/images/53_piano_grand_black.png) |
+
+## Everything from 1.0 / 1.1
 - **Kitchen** — base cabinets, drawers, sink cabinets, wall cabinets, glass cabinets and pantries in 5 finishes
   (white shaker, oak, walnut, sage, navy). **Countertops are separate**: put a cabinet down, then right-click it
   with a countertop (granite, marble, butcher block, quartz, black, concrete). Cabinets are real storage and work
@@ -40,6 +74,21 @@ See **[Releases](../../releases)**. Drop the jar into a 1.12.2 Forge or Cleanroo
 Each model is described as a list of boxes (`tools/specs.py`), built and painted in Blockbench by a small helper,
 and exported straight into the mod. Code is MIT — see `LICENSE`.
 
-## Credits
+## Requirements
+- Minecraft **1.12.2** with **Forge 14.23.5.2860+** or **[Cleanroom](https://github.com/CleanroomMC/Cleanroom)**
+- Standalone. Big packs: it adds many block ids, so use RoughlyEnoughIDs / JustEnoughIDs.
 
-Made with [Claude Code](https://claude.com/claude-code) and [Blockbench](https://www.blockbench.net).
+## Known issues
+- Not yet tested on a dedicated multiplayer server.
+- Gloss Tiles reflections are still experimental.
+- Many new block ids (batch 2 + batch 3 together are ~350 blocks).
+
+## Please report bugs!
+Found something broken? **[Open an issue](../../issues/new?template=bug_report.md)** with your `logs/latest.log`
+and mod list. Every report helps.
+
+## Credits & license
+- All code, models and textures are our own — **MIT** (see `LICENSE`). Ideas for batch 3 were inspired by what
+  people love in Decocraft; no Decocraft code or art is used.
+- Made with AI (Claude Opus 5.5), directed by Josie. Built with [Claude Code](https://claude.com/claude-code) and
+  [Blockbench](https://www.blockbench.net).

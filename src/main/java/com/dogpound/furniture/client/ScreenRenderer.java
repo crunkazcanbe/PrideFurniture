@@ -37,6 +37,7 @@ import net.minecraft.util.ResourceLocation;
  * config/pridefurniture/screens/ and sneak + right-click the fridge to flip through them.
  */
 public class ScreenRenderer extends TileEntitySpecialRenderer<TileMachine> {
+    private static final double[] CRT = {2.6, 11.0, 2.4, 10.6, 1.5}, ARCADE = {2.6, 13.4, 16.2, 25.4, 5.3}, LAPTOP = {3.4, 12.6, 1.6, 7.6, 11.1};   // batch 3
     private static final double[] FRIDGE = {1.3, 5.8, 18.8, 29.2, 0.43}, TV = {-3.5, 19.5, 2.5, 15, 8.83}, PC = {1.5, 14.5, 4.5, 12.5, 9.83};
     private static final String[] BUILT_IN = {"pride", "weather", "aquarium"};
 
@@ -121,7 +122,8 @@ public class ScreenRenderer extends TileEntitySpecialRenderer<TileMachine> {
         IBlockState s = te.getWorld().getBlockState(te.getPos());
         if (!(s.getBlock() instanceof BlockFurniture)) return;
         String id = ((BlockFurniture) s.getBlock()).def.id;
-        double[] r = id.equals("fridge_smart") ? FRIDGE : id.equals("tv") ? TV : id.equals("computer") ? PC : null;   // x0 x1 y0 y1 z (pixels)
+        double[] r = id.equals("fridge_smart") ? FRIDGE : id.equals("tv") ? TV : id.equals("computer") ? PC
+                : id.equals("crt_tv") ? CRT : id.equals("arcade_cabinet") ? ARCADE : id.equals("laptop") ? LAPTOP : null;   // x0 x1 y0 y1 z (pixels)
         if (r == null || !id.equals("fridge_smart") && !s.getValue(BlockFurniture.ON)) return;
         List<Gif> all = gifs();
         if (all.isEmpty()) return;

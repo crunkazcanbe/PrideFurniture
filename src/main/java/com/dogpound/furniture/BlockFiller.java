@@ -28,7 +28,17 @@ public class BlockFiller extends Block {
         setHardness(1.5F);
     }
 
-    BlockPos main(IBlockAccess w, BlockPos pos) { return pos.offset(w.getBlockState(pos).getValue(TO_MAIN)); }
+    BlockPos main(IBlockAccess w, BlockPos pos) { return follow(w, pos.offset(w.getBlockState(pos).getValue(TO_MAIN))); }
+
+    /** helpers can chain (a top corner of a wide tank points down to the side helper, which points to the main block) */
+    static BlockPos follow(IBlockAccess w, BlockPos p) {
+        for (int i = 0; i < 3; i++) {
+            IBlockState s = w.getBlockState(p);
+            if (s.getBlock() != PrideFurniture.FILLER) break;
+            p = p.offset(s.getValue(TO_MAIN));
+        }
+        return p;
+    }
 
     private BlockFurniture mainBlock(IBlockAccess w, BlockPos pos) {
         Block b = w.getBlockState(main(w, pos)).getBlock();
@@ -55,16 +65,50 @@ public class BlockFiller extends Block {
     @Override public boolean onBlockActivated(World w, BlockPos pos, IBlockState s, EntityPlayer p, EnumHand hand, EnumFacing side, float hx, float hy, float hz) {
         BlockFurniture m = mainBlock(w, pos);
         BlockPos mp = main(w, pos);
-        return m != null && m.onBlockActivated(w, mp, w.getBlockState(mp), p, hand, side, hx, hy, hz);
+        // hit position relative to the main block, so big pieces know which part you clicked (tank hood, stand…)
+        return m != null && m.onBlockActivated(w, mp, w.getBlockState(mp), p, hand, side,
+                hx + pos.getX() - mp.getX(), hy + pos.getY() - mp.getY(), hz + pos.getZ() - mp.getZ());
+    }
+
+    /** left-click on the top half of a punching bag still punches it (batch 3) */
+    @Override public void onBlockClicked(World w, BlockPos pos, EntityPlayer p) {
+        BlockFurniture m = mainBlock(w, pos);
+        if (m != null) m.onBlockClicked(w, main(w, pos), p);
     }
 
     @Override public void breakBlock(World w, BlockPos pos, IBlockState s) {
-        BlockPos mp = pos.offset(s.getValue(TO_MAIN));
+        BlockPos mp = follow(w, pos.offset(s.getValue(TO_MAIN)));
         if (w.getBlockState(mp).getBlock() instanceof BlockFurniture) w.destroyBlock(mp, true);
         super.breakBlock(w, pos, s);
     }
 
     @Override public int quantityDropped(java.util.Random r) { return 0; }
+
+    // batch 2 A+B: climb the library ladder all the way up; a locked case's upper half is as tough as the case
+    @Override public boolean isLadder(IBlockState s, IBlockAccess w, BlockPos pos, net.minecraft.entity.EntityLivingBase e) {
+        BlockPos mp = main(w, pos); IBlockState ms = w.getBlockState(mp);
+        return ms.getBlock() instanceof BlockFurniture && ms.getBlock().isLadder(ms, w, mp, e);
+    }
+    @Override public float getPlayerRelativeBlockHardness(IBlockState s, EntityPlayer p, World w, BlockPos pos) {
+        BlockPos mp = main(w, pos); IBlockState ms = w.getBlockState(mp);
+        return ms.getBlock() instanceof BlockFurniture ? ms.getPlayerRelativeBlockHardness(p, w, mp) : super.getPlayerRelativeBlockHardness(s, p, w, pos);
+    }
+
+    // beds: the head end / second sleeper / top bunk is a helper block, so bed questions go to the main block
+    @Override public boolean isBed(IBlockState s, IBlockAccess w, BlockPos pos, @javax.annotation.Nullable net.minecraft.entity.Entity e) {
+        BlockFurniture m = mainBlock(w, pos);
+        return m != null && m.isBed(w.getBlockState(main(w, pos)), w, main(w, pos), e);
+    }
+    @Override public EnumFacing getBedDirection(IBlockState s, IBlockAccess w, BlockPos pos) {
+        BlockFurniture m = mainBlock(w, pos);
+        return m == null ? EnumFacing.NORTH : m.getBedDirection(w.getBlockState(main(w, pos)), w, main(w, pos));
+    }
+    @Override public BlockPos getBedSpawnPosition(IBlockState s, IBlockAccess w, BlockPos pos, @javax.annotation.Nullable EntityPlayer p) {
+        BlockFurniture m = mainBlock(w, pos);
+        return m == null ? null : m.getBedSpawnPosition(w.getBlockState(main(w, pos)), w, main(w, pos), p);
+    }
+    @Override public void setBedOccupied(IBlockAccess w, BlockPos pos, EntityPlayer p, boolean occupied) {}
+    @Override public boolean isBedFoot(IBlockAccess w, BlockPos pos) { return false; }
 
     @Override public ItemStack getPickBlock(IBlockState s, RayTraceResult t, World w, BlockPos pos, EntityPlayer p) {
         BlockFurniture m = mainBlock(w, pos);

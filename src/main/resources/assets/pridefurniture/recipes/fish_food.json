@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:wheat_seeds"
+  },
+  {
+   "item": "minecraft:wheat_seeds"
+  },
+  {
+   "item": "minecraft:fish",
+   "data": 0
+  }
+ ],
+ "result": {
+  "item": "pridefurniture:fish_food",
+  "count": 8
+ }
+}

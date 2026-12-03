@@ -33,7 +33,8 @@ public class TileMachine extends TileFurniture implements ITickable {
     public static boolean ticks(Kind k) {
         switch (k) {
             case FRIDGE: case DISHWASHER: case COMPACTOR: case STOVE: case MICROWAVE: case TOASTER: case COFFEE:
-            case BLENDER: case KETTLE: case WASHER: case DRYER: case SHOWER: case TUB: case SCREEN: return true;
+            case BLENDER: case KETTLE: case WASHER: case DRYER: case SHOWER: case TUB: case SCREEN:
+            case FRYER: case POPCORN: case JUICER: case ICEMAKER: case WAFFLE: case SLOWCOOKER: case MIXER: return true;   // batch 3
             default: return false;
         }
     }
@@ -42,7 +43,8 @@ public class TileMachine extends TileFurniture implements ITickable {
     public static int[][] lanes(Kind k) {
         switch (k) {
             case STOVE: return new int[][] {{0, -1, 4}, {1, -1, 5}, {2, -1, 6}, {3, -1, 7}};
-            case COFFEE: return new int[][] {{0, 1, 2}};
+            case COFFEE: case JUICER: case WAFFLE: case SLOWCOOKER: case MIXER: return new int[][] {{0, 1, 2}};
+            case FRYER: case POPCORN: case ICEMAKER: return new int[][] {{0, -1, 1}};
             case MICROWAVE: case TOASTER: case BLENDER: case KETTLE: case WASHER: case DRYER: return new int[][] {{0, -1, 1}};
             default: return new int[0][];
         }
@@ -56,6 +58,13 @@ public class TileMachine extends TileFurniture implements ITickable {
             case COFFEE: case KETTLE: return 120;
             case BLENDER: return 60;
             case WASHER: case DRYER: return 100;
+            case FRYER: return 90;
+            case POPCORN: return 60;
+            case JUICER: return 50;
+            case ICEMAKER: return 200;
+            case WAFFLE: return 80;
+            case SLOWCOOKER: return 300;
+            case MIXER: return 70;
             default: return 100;
         }
     }
@@ -82,6 +91,28 @@ public class TileMachine extends TileFurniture implements ITickable {
                 if (i == Item.getItemFromBlock(Blocks.CARPET) && in.getMetadata() != 0) return new ItemStack(Blocks.CARPET);
                 return ItemStack.EMPTY;
             case DRYER: return i == Item.getItemFromBlock(Blocks.SPONGE) && in.getMetadata() == 1 ? new ItemStack(Blocks.SPONGE) : ItemStack.EMPTY;
+            // batch 3 small appliances
+            case FRYER: {
+                if (i == Items.POTATO) { ItemStack f = item("fries"); f.setCount(2); return f; }
+                ItemStack r = FurnaceRecipes.instance().getSmeltingResult(in);
+                return !r.isEmpty() && r.getItem() instanceof ItemFood && i != Items.POTATO ? r.copy() : ItemStack.EMPTY;
+            }
+            case POPCORN: return i == Items.WHEAT_SEEDS ? item("popcorn") : ItemStack.EMPTY;
+            case ICEMAKER:
+                if (i == Items.WATER_BUCKET) return new ItemStack(Blocks.ICE);
+                return i == Item.getItemFromBlock(Blocks.ICE) ? new ItemStack(Blocks.PACKED_ICE) : ItemStack.EMPTY;
+            case JUICER:
+                return extra.getItem() == Items.GLASS_BOTTLE && (i == Items.APPLE || i == Items.MELON || i == Items.CARROT || i == Items.BEETROOT || i == Items.CHORUS_FRUIT
+                        || i == PrideFurniture.ITEMS.get("strawberry") || i == PrideFurniture.ITEMS.get("tomato") || i.getRegistryName().getResourcePath().contains("berr")
+                        || i.getRegistryName().getResourcePath().contains("orange") || i.getRegistryName().getResourcePath().contains("lemon")) ? item("juice") : ItemStack.EMPTY;
+            case WAFFLE: return i == Items.WHEAT && extra.getItem() == Items.EGG ? item("waffle") : ItemStack.EMPTY;
+            case SLOWCOOKER:
+                if (extra.getItem() != Items.BOWL) return ItemStack.EMPTY;
+                if (i == Item.getItemFromBlock(Blocks.BROWN_MUSHROOM) || i == Item.getItemFromBlock(Blocks.RED_MUSHROOM)) return new ItemStack(Items.MUSHROOM_STEW);
+                if (i == Items.BEETROOT) return new ItemStack(Items.BEETROOT_SOUP);
+                return i == Items.CARROT || i == Items.POTATO || i == Items.RABBIT || i == Items.BEEF || i == Items.CHICKEN || i == Items.PORKCHOP || i == Items.MUTTON
+                        || i == PrideFurniture.ITEMS.get("tomato") ? new ItemStack(Items.RABBIT_STEW) : ItemStack.EMPTY;
+            case MIXER: return i == Items.WHEAT && extra.getItem() == Items.DYE && extra.getMetadata() == EnumDyeColor.BROWN.getDyeDamage() ? new ItemStack(Items.COOKIE, 8) : ItemStack.EMPTY;
             default: return ItemStack.EMPTY;
         }
     }
@@ -119,8 +150,10 @@ public class TileMachine extends TileFurniture implements ITickable {
         if (out.isEmpty() || !inv.insertItem(lane[2], out, true).isEmpty()) { progress[l] = 0; return false; }
         if (++progress[l] < time(k)) return true;
         progress[l] = 0;
+        boolean bucket = in.getItem() == Items.WATER_BUCKET;
         inv.extractItem(lane[0], 1, false);
-        if (lane[1] >= 0) { inv.extractItem(lane[1], 1, false); give(inv, new ItemStack(Items.GLASS_BOTTLE)); }
+        if (lane[1] >= 0) { inv.extractItem(lane[1], 1, false); if (k == Kind.COFFEE) give(inv, new ItemStack(Items.GLASS_BOTTLE)); }
+        if (k == Kind.ICEMAKER && bucket) give(inv, new ItemStack(Items.BUCKET));
         if (k == Kind.KETTLE) give(inv, new ItemStack(Items.GLASS_BOTTLE));
         inv.insertItem(lane[2], out, false);
         world.playSound(null, pos, k == Kind.MICROWAVE ? SoundEvents.BLOCK_NOTE_BELL : k == Kind.TOASTER ? SoundEvents.BLOCK_PISTON_EXTEND

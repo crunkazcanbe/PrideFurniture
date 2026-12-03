@@ -483,15 +483,124 @@ def living():
          [C('seat', [3, 8, 3], [13, 10, 13], 'seat'), C('back', [3.5, 10, 11.5], [12.5, 22, 13.5], 'seat'), C('stripe', [7, 12, 11.3], [9, 21, 11.6], 'accent'),
           C('post', [7.3, 2, 7.3], [8.7, 8, 8.7], 'metal'), C('star1', [2.5, 1, 7.3], [13.5, 2, 8.7], 'metal'), C('star2', [7.3, 1, 2.5], [8.7, 2, 13.5], 'metal'),
           C('w1', [2, 0, 7], [3.5, 1, 9], 'seat'), C('w2', [12.5, 0, 7], [14, 1, 9], 'seat'), C('w3', [7, 0, 2], [9, 1, 3.5], 'seat'), C('w4', [7, 0, 12.5], [9, 1, 14], 'seat')], 10)
-    spec('fish_tank', {'glass': {'c': '#cfeaf2', 's': 'glass', 'a': 0.3}, 'water': {'c': '#3f9ad8', 's': 'glass', 'a': 0.45}, 'frame': dark,
-                       'sand': {'c': '#e2cf97', 's': 'granite', 'c2': '#c9b37a', 'c3': '#f4e6b8'}, 'weed': {'c': '#3fa04f', 's': 'paint'},
-                       'fish1': {'c': '#ff8c00', 's': 'paint'}, 'fish2': {'c': '#ef7fbf', 's': 'paint'}, 'fish3': {'c': '#ffed00', 's': 'paint'}, 'light': {'c': '#bfe8ff', 's': 'glow'}},
-         [C('base', [0, 0, 2], [16, 1, 14], 'frame'), C('lid', [0, 13, 2], [16, 14, 14], 'frame'), C('light', [2, 12.9, 5], [14, 13, 11], 'light'),
-          C('front', [0.5, 1, 2.2], [15.5, 13, 2.4], 'glass'), C('back', [0.5, 1, 13.6], [15.5, 13, 13.8], 'glass'),
-          C('left', [0.2, 1, 2.2], [0.4, 13, 13.8], 'glass'), C('right', [15.6, 1, 2.2], [15.8, 13, 13.8], 'glass'),
-          C('sand', [0.5, 1, 2.5], [15.5, 2.2, 13.5], 'sand'), C('water', [0.6, 2.2, 2.6], [15.4, 11.5, 13.4], 'water'),
-          C('weed1', [3, 2.2, 10], [4, 9, 11], 'weed'), C('weed2', [12, 2.2, 9], [13, 7.5, 10], 'weed'), C('rock', [9, 2.2, 10], [12, 4, 12.5], 'sand'),
-          C('fish1', [4, 6, 6], [7, 7.6, 6.8], 'fish1'), C('fish2', [9, 8.5, 7.5], [11.5, 9.8, 8.2], 'fish2'), C('fish3', [6, 4, 9], [8, 5.2, 9.6], 'fish3')], 7)
+
+
+def aquarium():
+    """Fish tanks: glass box, gravel, hood with a light strip, filter + heater. The WATER and the FISH are drawn
+    live by client/TankRenderer (the water boxes there must match these glass walls)."""
+    glass = {'c': '#d6eef5', 's': 'glass', 'a': 0.22}
+    frame = {'c': '#1d1e22', 's': 'dark'}
+    sand = {'c': '#e2cf97', 's': 'granite', 'c2': '#c9b37a', 'c3': '#f4e6b8'}
+    rock = {'c': '#7d7f86', 's': 'granite', 'c2': '#5b5d63', 'c3': '#a3a6ad'}
+    lamp = {'c': '#e8f4ff', 's': 'paint'}
+    led = {'c': '#7fffa0', 's': 'glow'}
+    filt = {'c': '#2b2d31', 's': 'dark'}
+    sponge = {'c': '#3d4046', 's': 'fabric'}
+    heater = {'c': '#cfe3ea', 's': 'glass', 'a': 0.65}
+    hcap = {'c': '#c0392b', 's': 'paint'}
+    gold = {'c': '#c9a24a', 's': 'metal'}
+    steel = {'c': '#c9ced4', 's': 'metal'}
+
+    def box(n, x0, y0, z0, x1, y1, z1, m='glass', post=0.45):
+        """glass walls + dark silicone corner posts"""
+        return [C(n + '_front', [x0 + 0.2, y0, z0], [x1 - 0.2, y1, z0 + 0.2], m), C(n + '_back', [x0 + 0.2, y0, z1 - 0.2], [x1 - 0.2, y1, z1], m),
+                C(n + '_left', [x0, y0, z0], [x0 + 0.2, y1, z1], m), C(n + '_right', [x1 - 0.2, y0, z0], [x1, y1, z1], m)] + \
+               [C(f'{n}_post{i}', [x, y0, z], [x + post, y1, z + post], 'frame')
+                for i, (x, z) in enumerate(((x0, z0), (x1 - post, z0), (x0, z1 - post), (x1 - post, z1 - post)))]
+
+    # nano desk tank (1 block). Water: x 1.3..14.7, y 2..10.3, z 3.3..12.7
+    spec('fish_tank', {'glass': glass, 'frame': frame, 'sand': sand, 'rock': rock, 'lamp': lamp, 'led': led, 'filter': filt,
+                       'sponge': sponge, 'heater': heater, 'hcap': hcap},
+         [C('base', [1, 0, 3], [15, 1, 13], 'frame')] + box('tank', 1, 1, 3, 15, 10.8, 13) +
+         [C('hood', [0.8, 10.8, 2.8], [15.2, 12.2, 13.2], 'frame'), C('hood_top', [1.6, 12.2, 3.6], [14.4, 12.6, 12.4], 'frame'),
+          C('hatch', [5, 12.2, 4.2], [11, 12.8, 7.5], 'filter'), C('led', [12.5, 11.2, 2.6], [13.3, 11.6, 2.8], 'led'),
+          C('lamp', [3, 10.6, 5], [13, 10.8, 11], 'lamp'),
+          C('gravel', [1.2, 1, 3.2], [14.8, 2, 12.8], 'sand'), C('gravel_back', [1.2, 2, 8], [14.8, 2.5, 12.8], 'sand'),
+          C('rock1', [3, 2, 9.5], [5.5, 3.6, 11.5], 'rock'), C('rock2', [4.8, 2, 10.6], [6.2, 2.9, 12.2], 'rock'),
+          C('filter', [11.6, 2.5, 10.6], [14.6, 9.6, 12.6], 'filter'), C('sponge', [11.8, 3, 10.4], [14.4, 7, 10.6], 'sponge'),
+          C('outlet', [12.6, 9.4, 9.8], [13.6, 10.2, 10.6], 'filter'),
+          C('heater', [1.8, 3, 11.4], [2.6, 9.4, 12.2], 'heater'), C('heater_cap', [1.7, 9.4, 11.3], [2.7, 10.4, 12.3], 'hcap')], 6)
+
+    # living-room tank: 2 wide (x 0..32) x 2 tall, walnut stand cabinet (storage) under it. Water: x 0.4..31.6, y 16.4..28.3, z 1.8..14.2
+    wood = {'c': '#6b4428', 's': 'wood'}
+    spec('fish_tank_living', {'glass': glass, 'frame': frame, 'sand': sand, 'rock': rock, 'lamp': lamp, 'led': led, 'filter': filt,
+                              'sponge': sponge, 'heater': heater, 'hcap': hcap, 'wood': wood, 'door': {'c': '#7d5232', 's': 'wood'}, 'handle': gold},
+         [C('plinth', [0.4, 0, 2], [31.6, 1, 14.6], 'frame'), C('stand', [0, 1, 1.6], [32, 13, 15], 'wood'),
+          C('stand_top', [-0.3, 13, 0.8], [32.3, 14.2, 15.4], 'wood'), C('divider', [15.7, 1.2, 1.2], [16.3, 12.6, 1.6], 'wood')] +
+         panel_door('door_l', 0.6, 15.6, 1.4, 12.6, 'door', 'wood') + panel_door('door_r', 16.4, 31.4, 1.4, 12.6, 'door', 'wood') +
+         knob('knob_l', 14.4, 7) + knob('knob_r', 17.6, 7) +
+         [C('tank_base', [0, 14.2, 1.4], [32, 15, 14.6], 'frame')] + box('tank', 0, 15, 1.4, 32, 28.8, 14.6) +
+         [C('hood', [-0.2, 28.8, 1.2], [32.2, 30.6, 14.8], 'frame'), C('hood_top', [0.8, 30.6, 2.2], [31.2, 31.2, 13.8], 'frame'),
+          C('hatch', [10, 30.6, 3], [22, 31.5, 8], 'filter'), C('hatch_knob', [15.4, 31.5, 3.4], [16.6, 31.9, 4.2], 'handle'),
+          C('led', [29, 29.4, 1.0], [30, 29.9, 1.2], 'led'), C('lamp', [2, 28.6, 4], [30, 28.8, 11], 'lamp'),
+          C('gravel', [0.2, 15, 1.6], [31.8, 16.4, 14.4], 'sand'), C('gravel_back', [0.2, 16.4, 9], [31.8, 17.2, 14.4], 'sand'),
+          C('rock1', [4, 16.4, 9.5], [8, 19, 12.5], 'rock'), C('rock2', [7, 16.4, 11], [9.5, 18, 13.5], 'rock'),
+          C('rock3', [21, 16.4, 10], [24, 18.2, 13], 'rock'), C('rock4', [23.5, 16.4, 11.5], [25.5, 17.4, 13.5], 'rock'),
+          C('filter', [28, 17, 12], [31.4, 28.2, 14.2], 'filter'), C('sponge', [28.2, 17.5, 11.8], [31.2, 22, 12], 'sponge'),
+          C('outlet', [28.6, 26.5, 10.5], [30.6, 27.5, 12], 'filter'),
+          C('heater', [1, 18, 12.8], [2, 27, 13.8], 'heater'), C('heater_cap', [0.9, 26.8, 12.7], [2.1, 28, 13.9], 'hcap')], 15)
+
+    # show tank: 3 wide (x -16..32, the middle block is the real one) x 2 tall, rimless glass on a charcoal cabinet, LED bar on legs.
+    # Water: x -15.6..31.6, y 11..29.5, z 1.8..14.2
+    cubes = [C('kick', [-15.6, 0, 2], [31.6, 0.6, 14.6], 'frame'), C('cab', [-16, 0.6, 1.6], [32, 8, 15], 'cab'),
+             C('cab_top', [-16.2, 8, 1.2], [32.2, 8.8, 15.2], 'frame'), C('stripe', [-16, 7.3, 1.45], [32, 7.6, 1.6], 'accent')]
+    for i in range(3):
+        x0 = -15.6 + i * 16
+        cubes += [C(f'door{i}', [x0, 1, 1.2], [x0 + 15.2, 7.1, 1.6], 'cab'), C(f'handle{i}', [x0 + 5, 6.1, 0.8], [x0 + 10.2, 6.5, 1.2], 'handle')]
+    cubes += [C('tank_base', [-16, 8.8, 1.4], [32, 9.4, 14.6], 'frame')] + box('tank', -16, 9.4, 1.4, 32, 30, 14.6, post=0.3) + \
+             [C('brace_f', [-16, 29.6, 1.4], [32, 30, 3], 'frame'), C('brace_b', [-16, 29.6, 13], [32, 30, 14.6], 'frame'),
+              C('brace_l', [-16, 29.6, 3], [-14.4, 30, 13], 'frame'), C('brace_r', [30.4, 29.6, 3], [32, 30, 13], 'frame'),
+              C('leg_l', [-12, 30, 6], [-11, 31.2, 10], 'frame'), C('leg_r', [27, 30, 6], [28, 31.2, 10], 'frame'),
+              C('led_bar', [-13, 31.2, 5.5], [29, 32, 10.5], 'frame'), C('lamp', [-12.5, 31.1, 6], [28.5, 31.2, 10], 'lamp'),
+              C('led', [27.6, 31.4, 5.3], [28.4, 31.8, 5.5], 'led'),
+              C('gravel', [-15.8, 9.4, 1.6], [31.8, 11, 14.4], 'sand'), C('gravel_back', [-15.8, 11, 8], [31.8, 12, 14.4], 'sand'),
+              C('rock1', [-12, 11, 9], [-6, 16, 13], 'rock'), C('rock2', [-8, 11, 11], [-3, 20, 14], 'rock'),
+              C('rock3', [14, 11, 10], [19, 14, 13.5], 'rock'), C('rock4', [20, 11, 11.5], [23, 17, 14], 'rock'),
+              C('overflow', [27, 11, 11.6], [31.6, 29.6, 14.2], 'filter'), C('comb', [27.2, 27, 11.4], [31.4, 29, 11.6], 'sponge'),
+              C('heater', [-15.4, 13, 12.8], [-14.4, 25, 13.8], 'heater'), C('heater_cap', [-15.5, 24.8, 12.7], [-14.3, 26, 13.9], 'hcap')]
+    spec('fish_tank_show', {'glass': glass, 'frame': frame, 'sand': sand, 'rock': rock, 'lamp': lamp, 'led': led, 'filter': filt,
+                            'sponge': sponge, 'heater': heater, 'hcap': hcap, 'cab': {'c': '#2a2b30', 's': 'paint'},
+                            'accent': {'c': '#ef7fbf', 's': 'paint'}, 'handle': steel}, cubes, 15)
+
+    # tank items: fish food tub, gravel vacuum, and decorations that sit in the tank
+    spec('fish_food', {'tub': {'c': '#f2c94c', 's': 'paint'}, 'lid': {'c': '#e74c3c', 's': 'paint'}, 'label': {'c': '#7fd6ff', 's': 'paint'},
+                       'fish': {'c': '#ff8c00', 's': 'paint'}},
+         [C('tub', [5, 0, 5], [11, 9, 11], 'tub'), C('label', [4.8, 2, 4.8], [11.2, 7, 11.2], 'label'), C('lid', [4.6, 9, 4.6], [11.4, 11, 11.4], 'lid'),
+          C('fish', [6.5, 3.5, 4.6], [9.5, 5.5, 4.8], 'fish'), C('tail', [9.5, 3.8, 4.6], [10.3, 5.2, 4.8], 'fish')], 5)
+    spec('gravel_vacuum', {'tube': {'c': '#d6eef5', 's': 'glass', 'a': 0.5}, 'cap': frame, 'hose': {'c': '#5fbf6a', 's': 'paint'}, 'bulb': {'c': '#c0392b', 's': 'paint'}},
+         [C('tube', [6, 3, 6], [10, 16, 10], 'tube'), C('cap', [5.6, 14.6, 5.6], [10.4, 16, 10.4], 'cap'), C('neck', [7.3, 16, 7.3], [8.7, 16, 8.7], 'cap'),
+          C('hose', [7.4, 0, 7.4], [8.6, 3, 8.6], 'hose'), C('bulb', [6.6, 0.5, 6.6], [9.4, 2.5, 9.4], 'bulb')], 8)
+    stone = {'c': '#9aa0a6', 's': 'granite', 'c2': '#6f747a', 'c3': '#c3c7cc'}
+    cubes = [C('base', [2, 0, 2], [14, 1, 14], 'rock'), C('keep', [5.5, 1, 5.5], [10.5, 11, 10.5], 'stone'),
+             C('door', [7, 1, 5.3], [9, 4.5, 5.5], 'dark'), C('window', [7.5, 7, 5.3], [8.5, 8.5, 5.5], 'dark'),
+             C('wall_f', [3.5, 1, 3], [12.5, 5, 4], 'stone'), C('wall_b', [3.5, 1, 12], [12.5, 5, 13], 'stone'),
+             C('pole', [7.8, 11, 7.8], [8.2, 15, 8.2], 'dark'), C('flag', [8.2, 13, 7.9], [11, 15, 8.1], 'flag')]
+    for i, (x, z) in enumerate(((2.5, 2.5), (10.5, 2.5), (2.5, 10.5), (10.5, 10.5))):
+        cubes += [C(f'tower{i}', [x, 1, z], [x + 3, 8, z + 3], 'stone'), C(f'roof{i}', [x - 0.3, 8, z - 0.3], [x + 3.3, 9, z + 3.3], 'roof'),
+                  C(f'spire{i}', [x + 0.8, 9, z + 0.8], [x + 2.2, 10.5, z + 2.2], 'roof')]
+    for i, (x, z) in enumerate(((5.5, 5.5), (9.5, 5.5), (5.5, 9.5), (9.5, 9.5))):
+        cubes.append(C(f'cren{i}', [x, 11, z], [x + 1, 12, z + 1], 'stone'))
+    spec('deco_castle', {'stone': stone, 'rock': rock, 'dark': frame, 'roof': {'c': '#8e44ad', 's': 'paint'}, 'flag': {'c': '#ef7fbf', 's': 'paint'}}, cubes, 7)
+    spec('deco_treasure', {'wood': {'c': '#6b4428', 's': 'wood'}, 'band': gold, 'coins': {'c': '#ffd34a', 's': 'glow'}, 'sand': sand, 'gem': {'c': '#e04a8a', 's': 'glow'}},
+         [C('sand', [2, 0, 3], [14, 0.6, 13], 'sand'), C('body', [3, 0.6, 5], [13, 5.6, 11], 'wood'),
+          C('band_l', [4.5, 0.6, 4.8], [5.3, 5.6, 11.2], 'band'), C('band_r', [10.7, 0.6, 4.8], [11.5, 5.6, 11.2], 'band'),
+          C('coins', [3.4, 5.6, 5.4], [12.6, 6.3, 10.6], 'coins'), C('gem', [7.2, 6.2, 7], [8.4, 7, 8.2], 'gem'),
+          C('lid', [3, 5.6, 9.6], [13, 11.6, 11.2], 'wood', r=['x', -22.5, [8, 5.6, 11]]),
+          C('lock', [7.4, 3.4, 4.5], [8.6, 5, 5], 'band'), C('spill', [12.5, 0.6, 4], [14, 1.1, 5.5], 'coins')], 4)
+    spec('deco_coral', {'rock': rock, 'pink': {'c': '#ef7fbf', 's': 'paint'}, 'orange': {'c': '#ff8c5a', 's': 'paint'}, 'purple': {'c': '#9b59b6', 's': 'paint'}},
+         [C('rock', [4.5, 0, 4.5], [11.5, 2, 11.5], 'rock'), C('trunk', [7.2, 2, 7.2], [8.8, 9, 8.8], 'pink'),
+          C('arm1', [4.5, 4, 7.4], [7.2, 5.2, 8.6], 'pink'), C('arm1_up', [4.5, 5.2, 7.4], [5.7, 10, 8.6], 'pink'),
+          C('arm2', [8.8, 3, 7.4], [11.5, 4.2, 8.6], 'orange'), C('arm2_up', [10.3, 4.2, 7.4], [11.5, 8, 8.6], 'orange'),
+          C('arm3', [7.4, 5, 4.5], [8.6, 6.2, 7.2], 'purple'), C('arm3_up', [7.4, 6.2, 4.5], [8.6, 11, 5.7], 'purple'),
+          C('tip0', [7, 9, 7], [9, 10, 9], 'orange'), C('tip1', [4.3, 10, 7.2], [5.9, 11, 8.8], 'orange'), C('tip2', [7.2, 11, 4.3], [8.8, 12, 5.9], 'pink')], 6)
+    leaf, leaf2 = {'c': '#3fa04f', 's': 'paint'}, {'c': '#6fc76a', 's': 'paint'}
+    cubes = [C('pot', [6, 0, 6], [10, 1.5, 10], 'rock'), C('crown', [7.3, 1.5, 7.3], [8.7, 3, 8.7], 'leaf')]
+    for i, (ax, ang, x0, z0, x1, z1, h) in enumerate((('x', -22.5, 7.5, 3, 8.5, 8, 13), ('x', 22.5, 7.5, 8, 8.5, 13, 12), ('z', 22.5, 3, 7.5, 8, 8.5, 11),
+                                                    ('z', -22.5, 8, 7.5, 13, 8.5, 14), ('x', 0, 7.6, 6.5, 8.4, 9.5, 15))):
+        cubes.append(C(f'leaf{i}', [x0, 2, z0], [x1, h, z1], 'leaf' if i % 2 else 'leaf2', r=[ax, ang, [8, 2, 8]] if ang else None))
+    for c in cubes:
+        if c.get('r') is None: c.pop('r', None)
+    spec('deco_plant', {'rock': rock, 'leaf': leaf, 'leaf2': leaf2}, cubes, 7)
 
 
 kitchen()
@@ -500,6 +609,10 @@ foods()
 workshop()
 stairs()
 living()
+aquarium()
+import specs_cd; specs_cd.build(globals())   # batch 2 C+D: bedroom, office, garage (+ models-src/home-layout.json)
+import batch3deco  # batch 3 (Decocraft-style working deco) rides on batch2a's tables
+import batch2a; SPECS.update(batch2a.SPECS)          # batch 2 A+B: shelves, display, living, dining (tools/batch2a.py)
 os.makedirs(OUT, exist_ok=True)
 for n, s in SPECS.items():
     if n == 'fridge_smart':

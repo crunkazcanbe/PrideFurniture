@@ -1938,6 +1938,53 @@
   ]
  },
  {
+  "id": "fish_tank_living",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:glass",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "fish_tank_show",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:glass",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glowstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
   "id": "countertop_granite",
   "count": 3,
   "category": "Countertops",
@@ -2027,6 +2074,7308 @@
    },
    {
     "item": "minecraft:iron_nugget",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_single_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_double_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 3
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "bed_queen_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 8,
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_single_gray",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_double_gray",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 3
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "bed_queen_gray",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 8,
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_single_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_double_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 3
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "bed_queen_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 8,
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_single_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_double_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 3
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "bed_queen_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 8,
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_single_pride",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 10,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bed_double_pride",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 10,
+    "count": 3
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "bed_queen_pride",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 8,
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 10,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bunk_bed_oak_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 11,
+    "count": 2
+   },
+   {
+    "item": "minecraft:ladder",
+    "count": 1
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bunk_bed_oak_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 6,
+    "count": 2
+   },
+   {
+    "item": "minecraft:ladder",
+    "count": 1
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "loft_bed_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   },
+   {
+    "item": "minecraft:ladder",
+    "count": 1
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bunk_bed_white_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 11,
+    "count": 2
+   },
+   {
+    "item": "minecraft:ladder",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bunk_bed_white_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 6,
+    "count": 2
+   },
+   {
+    "item": "minecraft:ladder",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "loft_bed_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 1
+   },
+   {
+    "item": "minecraft:ladder",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "canopy_bed_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "canopy_bed_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 1
+   },
+   {
+    "item": "minecraft:bed",
+    "data": 14,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_cherry",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_cherry",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_cherry",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_cherry",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_black",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_black",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_black",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_black",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "nightstand_shabby",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_shabby",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dresser_mirror_shabby",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wardrobe_shabby",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dressing_table_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "dressing_table_black",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "dressing_table_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "vanity_stool_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "vanity_stool_gray",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "vanity_stool_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "vanity_stool_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "vanity_stool_white",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "hope_chest_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "hope_chest_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "hope_chest_cherry",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "hope_chest_shabby",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "storage_ottoman_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "storage_ottoman_gray",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "storage_ottoman_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "storage_ottoman_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "storage_ottoman_cream",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 4,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "toy_chest_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "toy_chest_blue",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 12,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "toy_chest_pride",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 11,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 5,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bean_bag_pink",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 8
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bean_bag_gray",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 8
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bean_bag_navy",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 8
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bean_bag_sage",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 8
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bean_bag_pride",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 14,
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 5,
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 10,
+    "count": 1
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "standing_mirror_oak",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "standing_mirror_walnut",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:planks",
+    "data": 5,
+    "count": 6
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "standing_mirror_gold",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "garment_rack_chrome",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "garment_rack_wood",
+  "count": 1,
+  "category": "Bedroom",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "filing_cabinet_2_steel",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "filing_cabinet_4_steel",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "filing_cabinet_2_oak",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "filing_cabinet_4_oak",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "filing_cabinet_2_black",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "filing_cabinet_4_black",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "roll_top_desk_oak",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "roll_top_desk_walnut",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "roll_top_desk_cherry",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "safe_gray",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:iron_block",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 8,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "safe_black",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:iron_block",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "safe_pink",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:iron_block",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "tool_chest_red",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "tool_chest_black",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "tool_chest_pink",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "workbench_vise",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:crafting_table",
+    "count": 1
+   },
+   {
+    "item": "minecraft:anvil",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sewing_table",
+  "count": 1,
+  "category": "Office & Hobby",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 3
+   },
+   {
+    "item": "minecraft:wool",
+    "count": 1
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "patio_table_teak",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 3
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:planks",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "patio_lounger_teak",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:planks",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "patio_table_white",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 3,
+    "count": 3
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "patio_lounger_white",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bbq_grill",
+  "count": 1,
+  "category": "Garage & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:furnace",
+    "count": 1
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "wall_sconce_brass",
+  "count": 1,
+  "category": "Lighting",
+  "ingredients": [
+   {
+    "item": "minecraft:torch",
+    "count": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "wall_sconce_black",
+  "count": 1,
+  "category": "Lighting",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:torch",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wall_sconce_crystal",
+  "count": 1,
+  "category": "Lighting",
+  "ingredients": [
+   {
+    "item": "minecraft:quartz",
+    "count": 3
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pendant_industrial",
+  "count": 1,
+  "category": "Lighting",
+  "ingredients": [
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pendant_globe",
+  "count": 1,
+  "category": "Lighting",
+  "ingredients": [
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pendant_rattan",
+  "count": 1,
+  "category": "Lighting",
+  "ingredients": [
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:reeds",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_wide_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_wide_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_wide_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_glass",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "floating_shelf_wide_glass",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 6
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "corner_shelf_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "corner_shelf_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "corner_shelf_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "corner_shelf_black",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ladder_shelf_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ladder_shelf_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ladder_shelf_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ladder_shelf_black",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_2x2_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_3x3_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_2x2_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_3x3_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_2x2_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_3x3_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_2x2_black",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cube_storage_3x3_black",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "victorian_shelf_mahogany",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "victorian_shelf_ivory",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "curio_cabinet_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "curio_cabinet_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "curio_cabinet_black",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "library_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "library_walnut",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "library_cherry",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "library_white",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:book",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "honeycomb_shelf_oak",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "honeycomb_shelf_walnut",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "honeycomb_shelf_white",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "honeycomb_shelf_rainbow",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 14,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 11,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 10,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 5,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "mug_rack",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "wall_hooks",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "pegboard_tan",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pegboard_white",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pegboard_pink",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plant_stand_oak",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "plant_stand_iron",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_bars",
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "record_cabinet_walnut",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "record_cabinet_oak",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "record_cabinet_black",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "record_player",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "trophy_case",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sword_rack",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:iron_sword",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "armor_mannequin",
+  "count": 1,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "minecraft:armor_stand",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_round_oak",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_long_oak",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_ext_oak",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_round_walnut",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_long_walnut",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_ext_walnut",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_round_cherry",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_long_cherry",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_ext_cherry",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_round_white",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_long_white",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_ext_white",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_round_black",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_long_black",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dining_ext_black",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_spindle_oak",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_parsons_oak",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_ladder_oak",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_spindle_walnut",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_parsons_walnut",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_ladder_walnut",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_spindle_cherry",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_parsons_cherry",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_ladder_cherry",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_spindle_white",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_parsons_white",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_ladder_white",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_spindle_black",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_parsons_black",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chair_ladder_black",
+  "count": 2,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_white",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_oak",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_walnut",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_cherry",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_black",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_shabby",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_sage",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "china_hutch_navy",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sideboard_white",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_oak",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_walnut",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_cherry",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_black",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_shabby",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_sage",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "sideboard_navy",
+  "count": 1,
+  "category": "Dining Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bar_cart_brass",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "bar_cart_chrome",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "recliner_pink",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:lever",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "recliner_gray",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:lever",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "recliner_navy",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:lever",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "recliner_sage",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:lever",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "recliner_leather",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:leather",
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:lever",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "loveseat_pink",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_left_pink",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_right_pink",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_corner_pink",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "loveseat_gray",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_left_gray",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_right_gray",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_corner_gray",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "loveseat_navy",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_left_navy",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_right_navy",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_corner_navy",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "loveseat_sage",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_left_sage",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_right_sage",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 4
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "sectional_corner_sage",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "rocking_chair_oak",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "rocking_chair_walnut",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "rocking_chair_white",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "chandelier_crystal",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "chandelier_iron",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_nugget",
+    "count": 6
+   },
+   {
+    "item": "minecraft:glowstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "grandfather_clock_walnut",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:clock",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "grandfather_clock_cherry",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:clock",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "grandfather_clock_oak",
+  "count": 1,
+  "category": "Living Room",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:clock",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "piano_upright_black",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 3
+   },
+   {
+    "item": "minecraft:noteblock",
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "piano_grand_black",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "item": "minecraft:noteblock",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "piano_upright_walnut",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:noteblock",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "piano_grand_white",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "item": "minecraft:noteblock",
+    "count": 3
+   },
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "piano_bench_black",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 15,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "piano_bench_walnut",
+  "count": 1,
+  "category": "Music",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 15,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "hall_tree_oak",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "hall_tree_walnut",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "hall_tree_white",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "coat_rack",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "umbrella_stand",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_ingot",
+    "count": 7
+   }
+  ]
+ },
+ {
+  "id": "shoe_rack_oak",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   },
+   {
+    "item": "minecraft:log",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "shoe_rack_white",
+  "count": 1,
+  "category": "Entryway",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "blinds_white",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 3
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "blinds_oak",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "blinds_walnut",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "roller_blind_cream",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 3
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "roller_blind_navy",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 3
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "roller_blind_pink",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 3
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "curtains_pink",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "curtains_sage",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 13,
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "curtains_navy",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "curtains_gray",
+  "count": 2,
+  "category": "Windows",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 7,
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "ceiling_fan_white",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ceiling_fan_oak",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "desk_fan",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "box_fan",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 8
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "baby_mobile",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 2
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "ceiling_light_dome",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ceiling_panel_led",
+  "count": 2,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 3
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "desk_lamp_banker",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:stained_glass_pane",
+    "data": 13,
+    "count": 3
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "mushroom_lamp",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:red_mushroom",
+    "count": 1
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:quartz",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "neon_heart_pride",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 14,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 11,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 2,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 5,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "string_lights",
+  "count": 4,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:string",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "street_lamp",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:glowstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "lava_lamp_pink",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_bottle",
+    "count": 1
+   },
+   {
+    "item": "minecraft:magma_cream",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "lava_lamp_blue",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_bottle",
+    "count": 1
+   },
+   {
+    "item": "minecraft:magma_cream",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 12,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "jack_o_lantern_lamp",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:pumpkin",
+    "count": 1
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "disco_ball",
+  "count": 1,
+  "category": "Fans & Lights",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "radio_retro",
+  "count": 1,
+  "category": "Electronics",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 7
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "boombox",
+  "count": 1,
+  "category": "Electronics",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "jukebox_retro",
+  "count": 1,
+  "category": "Electronics",
+  "ingredients": [
+   {
+    "item": "minecraft:glass",
+    "count": 2
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:jukebox",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "crt_tv",
+  "count": 1,
+  "category": "Electronics",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 5
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "arcade_cabinet",
+  "count": 1,
+  "category": "Electronics",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 2
+   },
+   {
+    "item": "minecraft:diamond",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "laptop",
+  "count": 1,
+  "category": "Electronics",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "deep_fryer",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:cauldron",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "popcorn_machine",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 5
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:furnace",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "juicer",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:piston",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "ice_maker",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 7
+   },
+   {
+    "item": "minecraft:snow",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "waffle_iron",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "slow_cooker",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:cauldron",
+    "count": 3
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "stand_mixer",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:bowl",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chest_freezer",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:snow",
+    "count": 2
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "water_cooler",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:glass",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:bucket",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "dish_rack",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   }
+  ]
+ },
+ {
+  "id": "cake_stand",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:quartz",
+    "count": 5
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "pot_rack",
+  "count": 1,
+  "category": "Small Appliances",
+  "ingredients": [
+   {
+    "item": "minecraft:stick",
+    "count": 2
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "clawfoot_tub",
+  "count": 1,
+  "category": "Bath Extras",
+  "ingredients": [
+   {
+    "item": "minecraft:quartz_block",
+    "count": 4
+   },
+   {
+    "item": "minecraft:bucket",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "pedestal_sink",
+  "count": 1,
+  "category": "Bath Extras",
+  "ingredients": [
+   {
+    "item": "minecraft:quartz_block",
+    "count": 4
+   },
+   {
+    "item": "minecraft:cauldron",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "towel_warmer",
+  "count": 1,
+  "category": "Bath Extras",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plush_bear",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 3,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plush_bunny",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 15,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plush_cat",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 8,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plush_axolotl",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plush_dino",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 10,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "plush_pride_bear",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 2
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "rubber_duck",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:dye",
+    "data": 11,
+    "count": 1
+   },
+   {
+    "item": "minecraft:slime_ball",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "rocking_horse",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:planks",
+    "data": 2,
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "dollhouse",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "digital_clock",
+  "count": 1,
+  "category": "Kids & Toys",
+  "ingredients": [
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:clock",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "chalkboard",
+  "count": 1,
+  "category": "Office & School",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 8
+   },
+   {
+    "item": "minecraft:coal",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "locker_blue",
+  "count": 1,
+  "category": "Office & School",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "locker_red",
+  "count": 1,
+  "category": "Office & School",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "locker_gray",
+  "count": 1,
+  "category": "Office & School",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 7,
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "school_desk",
+  "count": 1,
+  "category": "Office & School",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   }
+  ]
+ },
+ {
+  "id": "vending_machine",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "item": "minecraft:glass_pane",
+    "count": 1
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "gumball_machine",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "claw_machine",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 4
+   },
+   {
+    "item": "minecraft:glowstone_dust",
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 6,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "cash_register",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_pane",
+    "count": 2
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "shop_shelf",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 6
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "id": "produce_stand",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 5,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   }
+  ]
+ },
+ {
+  "id": "shopping_cart",
+  "count": 1,
+  "category": "Store & Market",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "iv_stand",
+  "count": 1,
+  "category": "Medical & Gym",
+  "ingredients": [
+   {
+    "item": "minecraft:glass_bottle",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "first_aid_kit",
+  "count": 1,
+  "category": "Medical & Gym",
+  "ingredients": [
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:speckled_melon",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wheelchair",
+  "count": 1,
+  "category": "Medical & Gym",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 3
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 11,
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 0,
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "punching_bag",
+  "count": 1,
+  "category": "Medical & Gym",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:leather",
+    "count": 1
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 14,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "exercise_bike",
+  "count": 1,
+  "category": "Medical & Gym",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 15,
+    "count": 1
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "treadmill",
+  "count": 1,
+  "category": "Medical & Gym",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 4
+   },
+   {
+    "item": "minecraft:redstone",
+    "count": 2
+   },
+   {
+    "item": "minecraft:piston",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "trampoline",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 5,
+    "count": 2
+   },
+   {
+    "item": "minecraft:slime_ball",
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "park_bench",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 6
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 2
+   }
+  ]
+ },
+ {
+  "id": "porch_swing",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 5
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 9,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "picnic_table",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 14,
+    "count": 3
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 5
+   }
+  ]
+ },
+ {
+  "id": "mailbox",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 3
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "type": "forge:ore_dict",
+    "ore": "plankWood",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "bird_bath",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:stone",
+    "count": 6
+   }
+  ]
+ },
+ {
+  "id": "garden_gnome",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:clay_ball",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 4,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "lawn_flamingo",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:iron_ingot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:feather",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "fire_pit",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:cobblestone",
+    "count": 7
+   },
+   {
+    "item": "minecraft:log",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pot_tomato",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:flower_pot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dirt",
+    "count": 1
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pot_strawberry",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:flower_pot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dirt",
+    "count": 1
+   },
+   {
+    "item": "minecraft:wheat_seeds",
+    "count": 1
+   },
+   {
+    "item": "minecraft:sugar",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "pot_flowers",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:flower_pot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dirt",
+    "count": 1
+   },
+   {
+    "item": "minecraft:red_flower",
+    "count": 1
+   },
+   {
+    "item": "minecraft:yellow_flower",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "flower_box",
+  "count": 1,
+  "category": "Garden & Outdoor",
+  "ingredients": [
+   {
+    "item": "minecraft:planks",
+    "count": 2
+   },
+   {
+    "item": "minecraft:dirt",
+    "count": 1
+   },
+   {
+    "item": "minecraft:red_flower",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "christmas_tree",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:glowstone",
+    "count": 1
+   },
+   {
+    "item": "minecraft:sapling",
+    "data": 1,
+    "count": 5
+   },
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "present_red",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "present_pink",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:chest",
+    "count": 1
+   },
+   {
+    "item": "minecraft:paper",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   },
+   {
+    "item": "minecraft:string",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "snowman",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:snow",
+    "count": 2
+   },
+   {
+    "item": "minecraft:carrot",
+    "count": 1
+   },
+   {
+    "item": "minecraft:coal",
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "wreath",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:leaves",
+    "count": 3
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 1,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "stocking",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 14,
+    "count": 2
+   },
+   {
+    "item": "minecraft:wool",
+    "data": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "easter_basket",
+  "count": 1,
+  "category": "Holidays",
+  "ingredients": [
+   {
+    "item": "minecraft:wheat",
+    "count": 2
+   },
+   {
+    "item": "minecraft:egg",
+    "count": 1
+   },
+   {
+    "item": "minecraft:dye",
+    "data": 9,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "id": "furniture_key",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:gold_nugget",
+    "count": 4
+   }
+  ]
+ },
+ {
+  "id": "fabric_bin",
+  "count": 2,
+  "category": "Shelves & Display",
+  "ingredients": [
+   {
+    "item": "minecraft:wool",
+    "data": 12,
+    "count": 4
+   },
+   {
+    "item": "minecraft:string",
     "count": 1
    }
   ]

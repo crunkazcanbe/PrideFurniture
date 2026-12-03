@@ -1,6 +1,9 @@
 package com.dogpound.furniture;
 
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Random;
 
 import com.dogpound.furniture.Defs.Def;
@@ -51,21 +54,30 @@ public class BlockFurniture extends Block {
     public static final PropertyDirection FACING = PropertyDirection.create("facing", EnumFacing.Plane.HORIZONTAL);
     public static final PropertyEnum<Counter> COUNTER = PropertyEnum.create("counter", Counter.class);
     public static final PropertyBool ON = PropertyBool.create("on");
+    /** a dimmed light (aquarium moonlight) */
+    public static final PropertyBool DIM = PropertyBool.create("dim");
 
     public final Def def;
     private final AxisAlignedBB[] boxes = new AxisAlignedBB[4];
 
+    /** Furniture always drops itself: iron-material pieces (sofas, appliances) otherwise only dropped to a pickaxe. */
+    @Override
+    public boolean canHarvestBlock(net.minecraft.world.IBlockAccess world, net.minecraft.util.math.BlockPos pos, net.minecraft.entity.player.EntityPlayer player) {
+        return true;
+    }
+
     public BlockFurniture(Def def) {
-        super(def.kind == Kind.STORAGE && def.id.contains("oak") || def.id.contains("walnut") ? Material.WOOD : Material.IRON);
+        super(def.kind == Kind.STORAGE && def.id.contains("oak") || def.id.contains("walnut") || Displays.wood(def) ? Material.WOOD : Material.IRON);
         this.def = def;
         setRegistryName(PrideFurniture.ID, def.id);
         setUnlocalizedName(PrideFurniture.ID + "." + def.id);
         setCreativeTab(PrideFurniture.TAB);
         setHardness(1.5F).setResistance(6F);
         setSoundType(getMaterial(getDefaultState()) == Material.WOOD ? SoundType.WOOD : SoundType.METAL);
-        setDefaultState(blockState.getBaseState().withProperty(FACING, EnumFacing.NORTH).withProperty(COUNTER, Counter.NONE).withProperty(ON, false));
+        setDefaultState(blockState.getBaseState().withProperty(FACING, EnumFacing.NORTH).withProperty(COUNTER, Counter.NONE).withProperty(ON, false).withProperty(DIM, false));
         double[] b = def.box;
         for (EnumFacing f : EnumFacing.HORIZONTALS) boxes[f.getHorizontalIndex()] = rotate(b[0], b[1], b[2], b[3], b[4], b[5], f);
+        setTickRandomly(def.kind == Kind.GROWPOT);          // batch 3: potted plants grow
     }
 
     /** rotates a north-facing box to face f (models face north, blockstates turn them by y) */
@@ -79,14 +91,15 @@ public class BlockFurniture extends Block {
     }
 
     // ------------------------------------------------------------------ state
-    @Override protected BlockStateContainer createBlockState() { return new BlockStateContainer(this, FACING, COUNTER, ON); }
+    @Override protected BlockStateContainer createBlockState() { return new BlockStateContainer(this, FACING, COUNTER, ON, DIM); }
     @Override public IBlockState getStateFromMeta(int meta) {
-        return getDefaultState().withProperty(FACING, EnumFacing.getHorizontal(meta & 3)).withProperty(ON, (meta & 4) != 0);
+        return getDefaultState().withProperty(FACING, EnumFacing.getHorizontal(meta & 3)).withProperty(ON, (meta & 4) != 0).withProperty(DIM, (meta & 8) != 0);
     }
-    @Override public int getMetaFromState(IBlockState s) { return s.getValue(FACING).getHorizontalIndex() | (s.getValue(ON) ? 4 : 0); }
+    @Override public int getMetaFromState(IBlockState s) { return s.getValue(FACING).getHorizontalIndex() | (s.getValue(ON) ? 4 : 0) | (s.getValue(DIM) ? 8 : 0); }
 
     /** the countertop lives in the tile entity (7 kinds × 4 facings × on doesn't fit in 16 metas) */
     @Override public IBlockState getActualState(IBlockState s, IBlockAccess w, BlockPos pos) {
+        if (def.kind == Kind.BLIND) return s.withProperty(COUNTER, Deco.role(this, s, w, pos));   // batch 3: stacked blinds join up
         TileEntity te = w.getTileEntity(pos);
         return te instanceof TileFurniture ? s.withProperty(COUNTER, ((TileFurniture) te).counter) : s;
     }
@@ -100,11 +113,19 @@ public class BlockFurniture extends Block {
             if (above.getBlock() instanceof BlockFurniture && ((BlockFurniture) above.getBlock()).def.kind == Kind.STAIRS)
                 return getDefaultState().withProperty(FACING, above.getValue(FACING).getOpposite());
         }
-        boolean on = def.kind == Kind.LAMP || def.kind == Kind.FIREPLACE || def.kind == Kind.SCREEN;
+        boolean on = def.kind == Kind.LAMP || def.kind == Kind.FIREPLACE || def.kind == Kind.SCREEN || def.kind == Kind.TANK || Deco.startsOn(def.kind);
         return getDefaultState().withProperty(FACING, placer.getHorizontalFacing().getOpposite()).withProperty(ON, on);
     }
 
-    @Override public float getEnchantPowerBonus(World w, BlockPos pos) { return def.kind == Kind.BOOKS ? 1 : 0; }
+    @Override public float getEnchantPowerBonus(World w, BlockPos pos) { return def.kind == Kind.BOOKS || def.kind == Kind.LIBRARY ? 1 : 0; }
+    // batch 2 A+B: the library's rolling ladder is climbable; locked display cases resist everyone without the key
+    @Override public boolean isLadder(IBlockState s, IBlockAccess w, BlockPos pos, EntityLivingBase e) { return def.kind == Kind.LIBRARY && Displays.isLadder(w, pos); }
+    @Override public float getPlayerRelativeBlockHardness(IBlockState s, EntityPlayer p, World w, BlockPos pos) {
+        return def.kind == Kind.CASE && Displays.lockedFor(w, pos, p) ? 0 : super.getPlayerRelativeBlockHardness(s, p, w, pos);
+    }
+    @Override public float getExplosionResistance(World w, BlockPos pos, @javax.annotation.Nullable Entity e, net.minecraft.world.Explosion x) {
+        return def.kind == Kind.CASE && Displays.lockedFor(w, pos, null) ? 6000 : super.getExplosionResistance(w, pos, e, x);
+    }
 
     /** spiral stair treads (north-facing, in pixels): N, NE, E, SE, rising 4px each, plus the centre pole */
     private static final double[][] TREADS = {{4.3, 0, 0.2, 11.7, 1, 8}, {8, 4, 0.5, 15, 5, 8}, {8, 8, 4.3, 15.8, 9, 11.7}, {8, 12, 8, 15, 13, 15}, {7, 0, 7, 9, 16, 9}};
@@ -132,53 +153,99 @@ public class BlockFurniture extends Block {
         return def.has('n') ? NULL_AABB : getBoundingBox(s, w, p);
     }
     @Override public int getLightValue(IBlockState s, IBlockAccess w, BlockPos p) {
+        if (Deco.MINE.contains(def.kind)) return Deco.light(def, s, w, p);   // batch 3: dimmers, fan lights, trees
         if (!s.getValue(ON)) return 0;
         switch (def.kind) {
             case HOOD: return 13;
             case LAMP: case FIREPLACE: return 15;
             case SCREEN: return 6;
+            case TANK: return s.getValue(DIM) ? 7 : 14;
+            case CASE: return 11;
             default: return 0;
         }
     }
 
+    /** batch 3: blinds block light when closed, let some through when tilted */
+    @Override public int getLightOpacity(IBlockState s, IBlockAccess w, BlockPos p) { return def.kind == Kind.BLIND ? Deco.opacity(s) : super.getLightOpacity(s, w, p); }
+    @Override @SuppressWarnings("deprecation") public int getLightOpacity(IBlockState s) { return def.kind == Kind.BLIND ? Deco.opacity(s) : super.getLightOpacity(s); }
+
+    // ------------------------------------------------------------------ batch 3 hooks: redstone, rolling blinds, growing, trampoline, punching
+    @Override public void neighborChanged(IBlockState s, World w, BlockPos pos, Block from, BlockPos fromPos) {
+        if (Deco.MINE.contains(def.kind)) Deco.neighbor(this, s, w, pos);
+    }
+    @Override public void updateTick(World w, BlockPos pos, IBlockState s, Random r) { if (Deco.MINE.contains(def.kind)) Deco.updateTick(this, w, pos, s, r); }
+    @Override public void onFallenUpon(World w, BlockPos pos, Entity e, float dist) {
+        if (def.kind == Kind.BOUNCE && !e.isSneaking()) e.fall(dist, 0F); else super.onFallenUpon(w, pos, e, dist);
+    }
+    @Override public void onLanded(World w, Entity e) {
+        if (def.kind == Kind.BOUNCE && !e.isSneaking() && e.motionY < -0.15) {
+            e.motionY = Math.min(1.5, -e.motionY * 1.06 + 0.1);
+            if (w.isRemote) w.playSound(e.posX, e.posY, e.posZ, SoundEvents.ENTITY_SLIME_JUMP, SoundCategory.BLOCKS, 0.4F, 1.3F, false);
+        } else super.onLanded(w, e);
+    }
+    @Override public void onBlockClicked(World w, BlockPos pos, EntityPlayer p) { if (def.kind == Kind.BAG) Deco.punch(w, pos, p); }
+    @Override public boolean eventReceived(IBlockState s, World w, BlockPos pos, int id, int param) {
+        TileEntity te = w.getTileEntity(pos);
+        if (def.kind == Kind.BAG && te instanceof TileDeco) { if (w.isRemote) { ((TileDeco) te).swingAt = w.getTotalWorldTime(); ((TileDeco) te).swingYaw = param / 10F; } return true; }
+        return super.eventReceived(s, w, pos, id, param);
+    }
+    @Override public void getDrops(net.minecraft.util.NonNullList<ItemStack> drops, IBlockAccess w, BlockPos pos, IBlockState s, int fortune) {
+        if (def.kind != Kind.PRESENT) super.getDrops(drops, w, pos, s, fortune);      // presents drop themselves, wrapped, in breakBlock
+    }
+
     // ------------------------------------------------------------------ tile entity
     @Override public boolean hasTileEntity(IBlockState s) { return true; }
-    @Override public TileEntity createTileEntity(World w, IBlockState s) { return TileMachine.ticks(def.kind) ? new TileMachine() : new TileFurniture(); }
+    @Override public TileEntity createTileEntity(World w, IBlockState s) {
+        if (Displays.MINE.contains(def.kind)) return Displays.newTile(def);   // batch 2 A+B
+        if (Deco.MINE.contains(def.kind)) return new TileDeco();               // batch 3
+        return def.kind == Kind.TANK ? new TileTank() : TileMachine.ticks(def.kind) ? new TileMachine() : new TileFurniture();
+    }
 
-    // ------------------------------------------------------------------ 2-tall / 2-long helpers
-    /** where the extra block of a 2-tall (up) or 2-long (behind) piece goes */
-    BlockPos extraPos(BlockPos pos, IBlockState s) {
-        if (def.has('t')) return pos.up();
-        if (def.has('l')) return pos.offset(s.getValue(FACING).getOpposite());
-        return null;
+    // ------------------------------------------------------------------ 2-tall / 2-long / wide helpers
+    /** every invisible helper block of a big piece → the way back toward the main block (models run +x = facing.rotateY()) */
+    Map<BlockPos, EnumFacing> extras(BlockPos pos, IBlockState s) {
+        Map<BlockPos, EnumFacing> m = new LinkedHashMap<>();
+        EnumFacing f = s.getValue(FACING), right = f.rotateY();
+        if (def.has('l')) m.put(pos.offset(f.getOpposite()), f);
+        List<BlockPos> row = new ArrayList<>();
+        row.add(pos);
+        if (def.has('w') || def.has('W')) { m.put(pos.offset(right), right.getOpposite()); row.add(pos.offset(right)); }
+        if (def.has('W')) { m.put(pos.offset(right, -1), right); row.add(pos.offset(right, -1)); }
+        if (def.has('t')) for (BlockPos b : row) m.put(b.up(), EnumFacing.DOWN);
+        if (def.has('T')) for (BlockPos b : row) { m.put(b.up(), EnumFacing.DOWN); m.put(b.up(2), EnumFacing.DOWN); }   // 3 tall (library)
+        return m;
     }
 
     @Override public boolean canPlaceBlockAt(World w, BlockPos pos) {
         if (!super.canPlaceBlockAt(w, pos)) return false;
         if (def.has('t')) return w.getBlockState(pos.up()).getBlock().isReplaceable(w, pos.up());
+        if (def.has('T')) return w.getBlockState(pos.up()).getBlock().isReplaceable(w, pos.up()) && w.getBlockState(pos.up(2)).getBlock().isReplaceable(w, pos.up(2));
         return true;
     }
 
     @Override public void onBlockPlacedBy(World w, BlockPos pos, IBlockState s, EntityLivingBase placer, ItemStack stack) {
-        BlockPos x = extraPos(pos, s);
-        if (x == null) return;
-        if (!w.getBlockState(x).getBlock().isReplaceable(w, x)) {           // no room behind a bathtub → give it back
+        Map<BlockPos, EnumFacing> x = extras(pos, s);
+        for (BlockPos b : x.keySet()) if (!w.getBlockState(b).getBlock().isReplaceable(w, b)) {   // no room (behind a bathtub, beside a tank) → give it back
+            if (placer instanceof EntityPlayer && !w.isRemote) ((EntityPlayer) placer).sendStatusMessage(new TextComponentString("§7Not enough room here for that."), true);
             w.destroyBlock(pos, !(placer instanceof EntityPlayer && ((EntityPlayer) placer).capabilities.isCreativeMode));
             return;
         }
-        EnumFacing toMain = def.has('t') ? EnumFacing.DOWN : s.getValue(FACING);
-        w.setBlockState(x, PrideFurniture.FILLER.getDefaultState().withProperty(BlockFiller.TO_MAIN, toMain));
+        for (Map.Entry<BlockPos, EnumFacing> e : x.entrySet())
+            w.setBlockState(e.getKey(), PrideFurniture.FILLER.getDefaultState().withProperty(BlockFiller.TO_MAIN, e.getValue()));
+        if (Deco.MINE.contains(def.kind) && !w.isRemote) Deco.placed(w, pos, placer, stack);   // batch 3: owner, wrapped presents
     }
 
     @Override public void breakBlock(World w, BlockPos pos, IBlockState s) {
         TileEntity te = w.getTileEntity(pos);
+        Displays.broken(w, pos, te, def);   // batch 2 A+B: bins drop, music stops
+        if (!w.isRemote) Deco.broken(w, pos, te, def);   // batch 3: radios stop, presents keep their gift
         if (te instanceof TileFurniture) {
             TileFurniture t = (TileFurniture) te;
             for (int i = 0; i < t.inv.getSlots(); i++) InventoryHelper.spawnItemStack(w, pos.getX(), pos.getY(), pos.getZ(), t.inv.getStackInSlot(i));
             if (t.counter != Counter.NONE) InventoryHelper.spawnItemStack(w, pos.getX(), pos.getY(), pos.getZ(), new ItemStack(PrideFurniture.ITEMS.get("countertop_" + t.counter.getName())));
+            if (t instanceof TileTank) ((TileTank) t).dropContents(w, pos);
         }
-        BlockPos x = extraPos(pos, s);
-        if (x != null && w.getBlockState(x).getBlock() == PrideFurniture.FILLER) w.setBlockToAir(x);
+        for (BlockPos x : extras(pos, s).keySet()) if (w.getBlockState(x).getBlock() == PrideFurniture.FILLER) w.setBlockToAir(x);
         for (EntitySeat seat : w.getEntitiesWithinAABB(EntitySeat.class, new AxisAlignedBB(pos).grow(1))) seat.setDead();
         super.breakBlock(w, pos, s);
     }
@@ -191,6 +258,8 @@ public class BlockFurniture extends Block {
         TileEntity te = w.getTileEntity(pos);
         TileFurniture t = te instanceof TileFurniture ? (TileFurniture) te : null;
         if (held.getItem() instanceof ItemCountertop) return false;               // the countertop item handles itself
+        if (Displays.handles(def)) return Displays.use(this, w, pos, s, p, hand, side, hx, hy, hz);   // batch 2 A+B
+        if (Deco.MINE.contains(def.kind)) return Deco.use(this, w, pos, s, p, held, side, hy);         // batch 3
         if (def.kind == Kind.WORKBENCH) {
             if (w.isRemote) com.dogpound.furniture.client.ClientSetup.openWorkbench();
             w.playSound(null, pos, SoundEvents.BLOCK_WOOD_HIT, SoundCategory.BLOCKS, 0.6F, 1.2F);
@@ -211,7 +280,7 @@ public class BlockFurniture extends Block {
             case SINK:
             case VANITY:
                 if (sink(w, pos, p, held)) return true;
-                if (def.kind == Kind.VANITY || p.isSneaking()) { open(w, pos, p); return true; }
+                if (def.slots > 0 && (def.kind == Kind.VANITY || p.isSneaking())) { open(w, pos, p); return true; }
                 wash(w, pos, p, 10, "§bYou wash your hands. ✨");
                 return true;
             case FRIDGE:
@@ -306,12 +375,8 @@ public class BlockFurniture extends Block {
                 return true;
             }
             case TANK:
-                if (held.getItem() == Items.FISH || held.getItem() == Items.WHEAT_SEEDS) {
-                    if (!p.capabilities.isCreativeMode) held.shrink(1);
-                    ((net.minecraft.world.WorldServer) w).spawnParticle(EnumParticleTypes.WATER_BUBBLE, pos.getX() + 0.5, pos.getY() + 0.7, pos.getZ() + 0.5, 15, 0.25, 0.2, 0.25, 0.02);
-                    p.sendStatusMessage(new TextComponentString("§bThe fish swarm to the food. 🐟"), true);
-                } else p.sendStatusMessage(new TextComponentString("§7Blub blub. 🐠 §8(feed them fish or seeds)"), true);
-                return true;
+                if (!(te instanceof TileTank)) { te = new TileTank(); w.setTileEntity(pos, te); }   // a tank placed before fish were real
+                return ((TileTank) te).use(p, held, hy);
             case DECOR:
                 return false;
             default:
@@ -351,6 +416,7 @@ public class BlockFurniture extends Block {
 
     // ------------------------------------------------------------------ looks alive
     @Override public void randomDisplayTick(IBlockState s, World w, BlockPos pos, Random r) {
+        if (Deco.MINE.contains(def.kind)) { Deco.particles(def, s, w, pos, r); return; }
         if (def.kind == Kind.SHOWER && s.getValue(ON)) {
             EnumFacing f = s.getValue(FACING);
             for (int i = 0; i < 6; i++) {
@@ -369,8 +435,8 @@ public class BlockFurniture extends Block {
             w.spawnParticle(EnumParticleTypes.SMOKE_NORMAL, fx, pos.getY() + 0.6, fz, 0, 0.03, 0);
             if (r.nextInt(6) == 0) w.playSound(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, SoundEvents.BLOCK_FIRE_AMBIENT, SoundCategory.BLOCKS, 0.6F, 1F, false);
         }
-        if (def.kind == Kind.TANK && r.nextInt(2) == 0)
-            w.spawnParticle(EnumParticleTypes.WATER_BUBBLE, pos.getX() + 0.2 + r.nextDouble() * 0.6, pos.getY() + 0.2, pos.getZ() + 0.3 + r.nextDouble() * 0.4, 0, 0.05, 0);
+        if (def.kind == Kind.TANK && r.nextInt(30) == 0)            // bubbles are drawn by the tank renderer (vanilla bubbles pop outside real water)
+            w.playSound(pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, SoundEvents.BLOCK_WATER_AMBIENT, SoundCategory.BLOCKS, 0.08F, 1.6F, false);
         if (s.getValue(ON) && (def.kind == Kind.STOVE || def.kind == Kind.KETTLE || def.kind == Kind.COFFEE) && r.nextInt(2) == 0)
             w.spawnParticle(EnumParticleTypes.SMOKE_NORMAL, pos.getX() + 0.3 + r.nextDouble() * 0.4, pos.getY() + (def.kind == Kind.STOVE ? 1.05 : 0.6), pos.getZ() + 0.3 + r.nextDouble() * 0.4, 0, 0.03, 0);
     }

@@ -1,0 +1,80 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink_lit",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink_lit",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink_lit",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:lava_lamp_pink_lit",
+    "y": 270
+   }
+  }
+ ]
+}

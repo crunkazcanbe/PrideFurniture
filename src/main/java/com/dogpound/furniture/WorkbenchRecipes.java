@@ -72,6 +72,7 @@ public final class WorkbenchRecipes {
                         if (it != null) ings.add(new Ing(it, i.has("data") ? i.get("data").getAsInt() : -1, null, n));
                     }
                 }
+                if (RealisticParts.on()) ings = RealisticParts.convert(o.get("id").getAsString(), o.get("category").getAsString(), ings);   // realisticParts: IR Extras' furniture parts
                 all.add(new Recipe(o.get("id").getAsString(), o.get("category").getAsString(), o.get("count").getAsInt(), ings));
             }
         } catch (Exception ex) {

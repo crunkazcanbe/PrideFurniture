@@ -46,6 +46,7 @@ public final class ClientSetup {
             @Override public boolean shouldRender(EntitySeat s, net.minecraft.client.renderer.culling.ICamera c, double x, double y, double z) { return false; }
         });
         ClientRegistry.bindTileEntitySpecialRenderer(TileMachine.class, new ScreenRenderer());
+        ClientRegistry.bindTileEntitySpecialRenderer(com.dogpound.furniture.TileTank.class, new TankRenderer());
     }
 
     public static void openWorkbench() { Minecraft.getMinecraft().displayGuiScreen(new GuiWorkbench()); }

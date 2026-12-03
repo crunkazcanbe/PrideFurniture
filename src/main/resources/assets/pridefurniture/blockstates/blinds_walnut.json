@@ -1,0 +1,476 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "counter": "none",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "none",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "none",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "granite",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_b",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "granite",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_b",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "marble",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_t",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "marble",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_t",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "marble",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_m",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_m",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "none",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "none",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "none",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "granite",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_b",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "granite",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_b",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "marble",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_t",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "marble",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_t",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "marble",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_m",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_m",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "none",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "none",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "none",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "granite",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_b",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "granite",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_b",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "marble",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_t",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "marble",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_t",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "marble",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_m",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_m",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "none",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "none",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "none",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "granite",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_b",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "granite",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_b",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "marble",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_t",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "marble",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_t",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "marble",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_up",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_m",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "counter": "butcher",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:blinds_walnut_tilt_m",
+    "y": 270
+   }
+  }
+ ]
+}

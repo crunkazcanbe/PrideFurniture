@@ -1,0 +1,180 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s1",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s2",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s3",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s1",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s2",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s3",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s1",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s2",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s3",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "dim": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s1",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s2",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true",
+    "dim": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:pot_tomato_s3",
+    "y": 270
+   }
+  }
+ ]
+}

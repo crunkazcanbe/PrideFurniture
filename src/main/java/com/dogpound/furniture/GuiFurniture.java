@@ -62,6 +62,13 @@ public class GuiFurniture extends GuiContainer {
             case KETTLE: return "Water Bottle → Tea";
             case WASHER: return "Washes dye out";
             case DRYER: return "Wet Sponge → Sponge";
+            case FRYER: return "Potatoes → Fries, meat → fried";
+            case POPCORN: return "Wheat Seeds → Popcorn";
+            case JUICER: return "Fruit + Glass Bottle → Juice";
+            case ICEMAKER: return "Water Bucket → Ice → Packed Ice";
+            case WAFFLE: return "Wheat + Egg → Waffle";
+            case SLOWCOOKER: return "Veg / meat + Bowl → Stew";
+            case MIXER: return "Wheat + Cocoa → 8 Cookies";
             default: return "";
         }
     }

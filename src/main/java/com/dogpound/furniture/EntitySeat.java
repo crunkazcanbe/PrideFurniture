@@ -38,7 +38,7 @@ public class EntitySeat extends Entity {
     @Override public void onUpdate() {
         super.onUpdate();
         if (world.isRemote) return;
-        if (getPassengers().isEmpty() || !(world.getBlockState(seatPos()).getBlock() instanceof BlockFurniture)) setDead();
+        if (getPassengers().isEmpty() || !(world.getBlockState(seatPos()).getBlock() instanceof BlockFurniture || world.getBlockState(seatPos()).getBlock() == PrideFurniture.FILLER)) setDead();   // (2-wide loveseats seat you on the helper half)
     }
 
     @Override protected void removePassenger(Entity e) {

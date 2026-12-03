@@ -1,0 +1,84 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink_reclined",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink_reclined",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink_reclined",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:recliner_pink_reclined",
+    "y": 270
+   }
+  }
+ ]
+}

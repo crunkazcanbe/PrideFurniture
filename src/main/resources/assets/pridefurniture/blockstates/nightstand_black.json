@@ -1,0 +1,160 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__base",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__shut",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__on",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__off",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__base",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__shut",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__on",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__off",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__base",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__shut",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__on",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__off",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__base",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__shut",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "true"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__on",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "on": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:nightstand_black__off",
+    "y": 270
+   }
+  }
+ ]
+}

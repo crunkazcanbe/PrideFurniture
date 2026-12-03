@@ -1,0 +1,80 @@
+{
+ "multipart": [
+  {
+   "when": {
+    "facing": "north"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__base",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "north",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__shut",
+    "y": 0
+   }
+  },
+  {
+   "when": {
+    "facing": "east"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__base",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "east",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__shut",
+    "y": 90
+   }
+  },
+  {
+   "when": {
+    "facing": "south"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__base",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "south",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__shut",
+    "y": 180
+   }
+  },
+  {
+   "when": {
+    "facing": "west"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__base",
+    "y": 270
+   }
+  },
+  {
+   "when": {
+    "facing": "west",
+    "open": "false"
+   },
+   "apply": {
+    "model": "pridefurniture:wardrobe_shabby__shut",
+    "y": 270
+   }
+  }
+ ]
+}

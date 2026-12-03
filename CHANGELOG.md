@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.2.0 - 2026-12-03
+
+**PREVIEW** release — about 350 new furniture pieces, all our own models.
+
+### Added
+- **Batch 3 — Decocraft-style deco that works (95 blocks + 6 foods):** blinds / roller blinds / curtains (raise, lower, tilt; sets move together; redstone = raised; real light blocking), spinning ceiling / desk / box fans that blow items and mobs, dimmable lights (sneak = 100/75/50/25 %, redstone strength = brightness), radios / boombox / jukebox that play discs, CRT TV / arcade / laptop GIF screens, deep fryer, popcorn machine, juicer, ice maker, waffle iron, slow cooker, stand mixer, chest freezer, water cooler, plushies (hug = Regeneration), vending / gumball / claw machines, mailbox with flag (+ JSON web-hook outbox in the world folder), trampoline, treadmill / exercise bike / punching bag buffs, growing tomato / strawberry / flower pots, Christmas tree and holiday deco, gift boxes that keep their contents, IV stand, first-aid kit, chalkboard (writes a Book & Quill page), digital clock.
+- **Batch 2 (254 pieces):** shelves, living room, bedroom and office furniture — beds, sofas, sectionals, dining sets, dressers, wardrobes, desks, pianos, clocks, lights, patio sets and more.
+
+### Fixed
+- Living / show aquarium models failed to load.
+- Turntable music kept playing after the block was broken.
+- Venetian blind slats now cover the full block (no gap).
+
+**Known issues:** not tested on a dedicated server yet; many new block ids (use REID/JEID in big packs).
+
+**Please report bugs** in the Issues tab (attach `logs/latest.log`).
+
+Made with AI (Claude Opus 5.5), directed by Josie.
+
 ## 1.1.0 - 2026-10-07
 
 ### Added

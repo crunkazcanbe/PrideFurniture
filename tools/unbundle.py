@@ -12,6 +12,7 @@ for f in sorted(glob.glob(root + '/models-src/out/*.bundle.json')):
     m['textures'] = {'0': tex, 'particle': tex}
     for e in m['elements']:
         e.pop('name', None)
+        for k in ('from', 'to'): e[k] = [max(-16, min(32, v)) for v in e[k]]   # MC refuses models outside -16..32 (the aquariums' rims were at 32.3)
     json.dump(m, open(f'{A}/models/block/{name}.json', 'w'), separators=(',', ':'))
     open(f'{A}/textures/block/{name}.png', 'wb').write(base64.b64decode(b['png'].split(',', 1)[1]))
     print(name, len(m['elements']), 'elements')
